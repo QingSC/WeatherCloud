@@ -1,0 +1,49 @@
+# Gradle
+.gradle/
+build/
+app/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration
+local.properties
+gradle-app.setting
+
+# IDE
+.idea/
+*.iml
+.navigation/
+
+# OS
+.DS_Store
+
+# Android
+*.apk
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+captures/
+.externalNativeBuild
+.cxx
+*.log
+*.hprof
+
+# Kotlin
+.kotlin/
+
+# Claude / AI assistant
+.claude/
+
+# Project documentation and unrelated files
+*.docx
+*.pdf
+*.zip
+*.png
+*.md
+*.txt
+*.py
+
+# Keep README if exists
+!README.md
